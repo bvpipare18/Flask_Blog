@@ -31,3 +31,10 @@
 10. Access the flask app on 
     http://127.0.0.1:5000
 
+11. To set the debug environment to 1 we can follow below command
+    Linux/Mac - export FLASK_DEBUG=1
+
+12. print(__name__) this will print the module name in our case i.e. flaskblog
+
+13. If script is run directly then __name__ value will be __main__.
+    If script is getting imported in other script the __name__ will be flaskblog i.e. module name.    
